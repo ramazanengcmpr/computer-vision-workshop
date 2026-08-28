@@ -1,0 +1,26 @@
+# Sanal ortam
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Veri setleri (Kaggle / VisDrone - repoya konmaz)
+Dataset/
+video_sequence/
+video_sequences/
+VisDrone*/
+
+# Model agirliklari ve ciktilar
+*.keras
+*.h5
+*.pt
+outputs/
+*.mp4
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
